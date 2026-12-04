@@ -346,7 +346,7 @@
           I'm a software engineer with a background in distributed stream processing, DevOps, and full-stack development. I recently completed my PhD at <a href="https://uclouvain.be" target="_blank">UCLouvain</a>, where I designed and implemented systems for fine-grain resource management on top of <strong>Apache Flink</strong> and <strong>Apache Kafka</strong> — not just papers, but working software running on real production workloads.
         </p>
         <p class="about-lead">
-          Before that, I co-founded <strong>Read&amp;Rate</strong> as CTO (2017–2021), building a web application from scratch and managing all engineering and infrastructure. I currently work as a software engineer at <strong>UCLouvain's LIMe Lab</strong>, contributing to open-source clinical data platforms at the intersection of CS and healthcare.
+          Before that, I co-founded <strong>Read&amp;Rate</strong> as CTO (2017–2021), building a web application from scratch and managing all engineering and infrastructure. I previously worked as a software engineer at <strong>UCLouvain's LIMe Lab</strong> (Mar–Aug 2026), contributing to open-source clinical data platforms at the intersection of CS and healthcare.
         </p>
         <p class="about-lead">
           I care about clean systems design, observable infrastructure, and code that other engineers can actually maintain.
@@ -377,10 +377,13 @@
           </div>
 
           <div class="skill-cat">
-            <div class="skill-cat-label"><span class="cat-icon">⚙️</span>Distributed Systems &amp; Streaming</div>
+            <div class="skill-cat-label"><span class="cat-icon">⚙️</span>Data Engineering &amp; Streaming</div>
             <div class="tag-row">
               <span class="tag hot">Apache Flink</span>
               <span class="tag hot">Apache Kafka</span>
+              <span class="tag hot">Apache Airflow</span>
+              <span class="tag hot">dbt</span>
+              <span class="tag">DuckDB</span>
               <span class="tag">Stream Processing</span>
               <span class="tag">Elastic Scaling</span>
               <span class="tag">Resource Management</span>
@@ -450,6 +453,24 @@
       </div>
       <div class="reveal">
         <div class="project-grid">
+
+          <div class="project-card full">
+            <div class="project-header">
+              <div class="project-title">How good are NZ weather forecasts? — Forecast Verification Pipeline</div>
+              <span class="project-badge blue">Data Engineering · 2026</span>
+            </div>
+            <p class="project-desc">An end-to-end pipeline that collects hourly forecasts from four weather models (ECMWF, GFS, ICON, UK Met Office, via Open-Meteo) for seven New Zealand airports — Auckland, Hamilton, Ohakea, Wellington, Christchurch, Queenstown and Dunedin — and scores them against the METAR observations those airports actually reported, with data from September 2026 onwards. Apache Airflow (Docker Compose) runs ingestion and backfill DAGs into DuckDB; a dbt project models raw → staging → intermediate → marts and checks the data with 44 tests. Temperature, dew point, wind and pressure are scored; rain (yes/no and reliability) is being added. A GitHub Actions workflow rebuilds the public results site every six hours. Early findings: every model under-forecasts wind speed at every airport, and Queenstown, in its mountain valley, is the hardest place to forecast.</p>
+            <div class="tag-row" style="margin-bottom:.7rem">
+              <span class="tag">Apache Airflow</span><span class="tag">dbt</span><span class="tag">DuckDB</span><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Docker Compose</span><span class="tag">GitHub Actions</span>
+            </div>
+            <div class="proj-links">
+              <a class="proj-link" href="https://github.com/Donaschmi/nz-forecast-verification" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+                GitHub
+              </a>
+              <a class="proj-link" href="https://donaschmi.github.io/nz-forecast-verification/" target="_blank" rel="noopener">🌦 Live results</a>
+            </div>
+          </div>
 
           <div class="project-card">
             <div class="project-header">
@@ -554,7 +575,7 @@
           <div class="tl-item">
             <div class="tl-header">
               <div class="tl-title">Software Engineer — Post-Doctoral Researcher</div>
-              <div class="tl-date">Mar 2026 – Present</div>
+              <div class="tl-date">Mar 2026 – Aug 2026</div>
             </div>
             <div class="tl-org">UCLouvain · LIMe Lab (Sébastien Jodogne) · Belgium</div>
             <ul class="tl-bullets">
